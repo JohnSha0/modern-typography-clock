@@ -1,17 +1,28 @@
 # Modern Typography Clock
 
-A modern, minimalist, and lightweight desktop clock extension designed specifically for **GNOME 50** running natively on **Wayland** (Ubuntu 26.04+). 
+A modern, minimalist desktop typography clock with two native editions:
 
-Unlike standard extensions that float on top or sit in the top panel, this widget injects itself directly into the compositor's root stage beneath the window group. This means it acts functionally as a live, dynamic part of your wallpaper—it is mathematically guaranteed never to overlap, intercept clicks, or block your active application windows.
-
-## Features
-* **Wallpaper Integration:** True background rendering layer (sits strictly behind all windows).
-* **Dead-Center Alignment:** Horizontal center scaling with zero bottom offset.
-* **Custom Sci-Fi Typography:** Designed to look stunning using futuristic geometric font stacks like `Anurati` and `Orbitron`.
-* **Native Customization UI:** Adds a preference gear icon to your Extension Manager allowing on-the-fly modifications to text color (Hex input) and a toggle between 12-hour and 24-hour time formats.
+* **GNOME Edition (root directory):** GNOME Shell 46–50 extension (`Wayland` & `X11`) — renders behind application windows with `Anurati` + `Orbitron` typography and dynamic scaling.
+* **[XFCE / X11 Edition (`xfce/`)](xfce/README.md)** *(`v1.0.0-xfce` release)*: Native Python 3 + GTK 3 + Cairo/Pango desktop widget for XFCE/X11 with private bundled fonts and 1-command autostart install.
 
 ## Preview Layout
 ```text
       WEDNESDAY
     03 JUNE 2026
     - 06:30 PM -
+```
+
+## GNOME Installation
+```bash
+mkdir -p ~/.local/share/gnome-shell/extensions/modernclock@gnome-port
+cp -r extension.js stylesheet.css src fonts ~/.local/share/gnome-shell/extensions/modernclock@gnome-port/
+gnome-extensions enable modernclock@gnome-port
+```
+
+## XFCE / X11 Installation
+```bash
+cd xfce
+chmod +x install.sh
+./install.sh
+```
+See [xfce/README.md](xfce/README.md) for configuration options.

@@ -1,0 +1,10 @@
+build/
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+dist/
+
+__pycache__/
+*.pyc
