@@ -7,11 +7,9 @@ A modern, minimalist desktop typography clock with two native editions:
 
 ## Screenshots
 
-### GNOME Edition
-![Modern Typography Clock — GNOME](assets/Modern-Clock2.png)
-
-### XFCE / X11 Edition
-![Modern Typography Clock — XFCE](assets/xfce-clock.png)
+![Modern Typography Clock — Sci-Fi Space](assets/clock-scifi-space.png)
+![Modern Typography Clock — Sci-Fi Glitch](assets/clock-scifi-glitch.png)
+![Modern Typography Clock — XFCE Desktop](assets/xfce-clock.png)
 
 ## Preview Layout
 ```text
