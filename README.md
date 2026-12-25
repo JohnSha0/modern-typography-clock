@@ -5,6 +5,14 @@ A modern, minimalist desktop typography clock with two native editions:
 * **GNOME Edition (root directory):** GNOME Shell 46–50 extension (`Wayland` & `X11`) — renders behind application windows with `Anurati` + `Orbitron` typography and dynamic scaling.
 * **[XFCE / X11 Edition (`xfce/`)](xfce/README.md)** *(`v1.0.0-xfce` release)*: Native Python 3 + GTK 3 + Cairo/Pango desktop widget for XFCE/X11 with private bundled fonts and 1-command autostart install.
 
+## Screenshots
+
+### GNOME Edition
+![Modern Typography Clock — GNOME](assets/Modern-Clock2.png)
+
+### XFCE / X11 Edition
+![Modern Typography Clock — XFCE](assets/xfce-clock.png)
+
 ## Preview Layout
 ```text
       WEDNESDAY

@@ -2,6 +2,8 @@
 
 A native Python 3 + GTK 3 + Cairo/Pango desktop typography clock for **XFCE / X11**, matching the custom Anurati + Orbitron design of the GNOME edition without requiring GNOME Shell.
 
+![Modern Clock — XFCE / X11 Edition](../assets/xfce-clock.png)
+
 ## Features
 * **Private local fonts:** Loads `Anurati.otf`, `orbitron-medium.otf`, `Poppins.ttf`, and `Dune_Rise.otf` at runtime via `libfontconfig` — no system font changes or `fc-cache` required.
 * **Optical centering & auto-scaling:** Centers visible glyph bounds cleanly and scales across monitor resolutions.
